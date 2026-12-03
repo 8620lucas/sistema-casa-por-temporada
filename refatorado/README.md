@@ -18,6 +18,8 @@ O Casa da Sogra Locações é um sistema de gerenciamento via terminal desenvolv
 
 - Controle de Locações: Aluguel de casas com baixa automática de unidades disponíveis, validação da capacidade máxima de hóspedes e encerramento (checkout) com cálculo de multa por atraso na saída.
 
+- Avaliação de Atendimento: Pesquisa opcional de satisfação (nota de 1 a 5 e comentário) exibida automaticamente após a conclusão de cada locação.
+
 - Relatórios Gerenciais: Resumo de clientes, catálogo de casas, unidades disponíveis vs. alugadas, histórico de locações e faturamento total.
 
 ## Regras de Negócio Implementadas
@@ -34,6 +36,8 @@ O Casa da Sogra Locações é um sistema de gerenciamento via terminal desenvolv
 
 6. Integridade de Dados: Impede excluir clientes com locações pendentes ou casas que possuam unidades alugadas no momento.
 
+7. Avaliação Pós-Locação: Ao concluir o aluguel de uma casa, o cliente pode optar por avaliar o atendimento com nota inteira de 1 a 5 e comentário opcional.
+
 ##  Organização do Código
 
 - `app.py`: Arquivo principal responsável pelo menu e navegação do sistema.
@@ -42,3 +46,4 @@ O Casa da Sogra Locações é um sistema de gerenciamento via terminal desenvolv
 - `clientes.py`: Módulo com funções de CRUD e validações de clientes.
 - `casas.py`: Módulo com funções de CRUD do catálogo e unidades disponíveis das casas de temporada.
 - `locacoes.py`: Módulo com regras de negócio de aluguel, checkout, multas e relatórios.
+- `avaliacoes.py`: Módulo responsável pelo registro e exibição do relatório de avaliações de atendimento.
